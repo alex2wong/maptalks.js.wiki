@@ -5,3 +5,5 @@ Notes:// use regex to replace transform attributes:
 'translate(ddd) scale(1) rotateX(30deg) rotateZ(10deg)'.replace(/rotateX(.+)\s/g, `${pitch} `).replace(/rotateZ(.+)/g, `${bearing}`)
 
 ```
+
+Check tilting UI Marker demo here: https://alex2wong.github.io/maptalks.js/debug/uimarker.html
